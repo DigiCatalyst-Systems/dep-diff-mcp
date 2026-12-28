@@ -24,4 +24,4 @@ jobs:
       github.event.pull_request.user.login == 'dependabot[bot]' ||
       github.event.pull_request.user.login == 'renovate[bot]'
     steps:
-      - uses: DigiCatalyst-Systems/dependabot-risk@b52f928fe6f146f7aa29d5c820d7cd1cc57ece41 # v1.2.1
+      - uses: DigiCatalyst-Systems/dependabot-risk@c8e6aaa81ae26a08854f6414bd55081efa42c787 # v1.2.3
